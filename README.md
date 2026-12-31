@@ -1,2 +1,2 @@
 # leetcode-solutions
-My LeetCode solutions — synced automatically by LeetSync
+My LeetCode solutions 
