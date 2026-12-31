@@ -66,8 +66,8 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 ## Solution
 
 - **Language**: Java
-- **Runtime**: 0 ms
-- **Memory**: 42.4 MB
+- **Runtime**: 2 ms
+- **Memory**: 47.1 MB
 
 ---
 
