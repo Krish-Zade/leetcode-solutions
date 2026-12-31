@@ -49,23 +49,25 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 
 **Constraints:**
 
-	- `2 <= nums.length <= 10^4`
+	- `2 <= nums.length <= 104`
 
-	- `-10^9 <= nums[i] <= 10^9`
+	- `-109 <= nums[i] <= 109`
 
-	- `-10^9 <= target <= 10^9`
+	- `-109 <= target <= 109`
 
 	- **Only one valid answer exists.**
 
  
 
-**Follow-up: **Can you come up with an algorithm that is less than `O(n^2)` time complexity?
+**Follow-up: **Can you come up with an algorithm that is less than `O(n2)` time complexity?
 
 ---
 
 ## Solution
 
-- **Language**: Notes
+- **Language**: Java
+- **Runtime**: 0 ms
+- **Memory**: 42.4 MB
 
 ---
 
